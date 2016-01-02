@@ -1,0 +1,3 @@
+Welcome to the didcodechange wiki!
+
+This project is in its infancy, which is lots of design. The code will trickle in soon enough...
